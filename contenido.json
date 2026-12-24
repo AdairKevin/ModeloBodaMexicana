@@ -36,17 +36,39 @@
   "familia": {
     "titulo": "Nuestros padres",
     "padres": [
-      { "titulo": "De la novia", "nombres": "Rosa María Pérez y Jorge Luna" },
-      { "titulo": "Del novio", "nombres": "Guadalupe Cruz y Manuel Ortega" }
+      {
+        "titulo": "De la novia",
+        "nombres": "Rosa María Pérez y Jorge Luna"
+      },
+      {
+        "titulo": "Del novio",
+        "nombres": "Guadalupe Cruz y Manuel Ortega"
+      }
     ]
   },
   "padrinos": {
     "titulo": "La lotería de los padrinos",
     "cartas": [
-      { "numero": "1", "carta": "El lazo", "nombres": "Elena y Tomás Luna" },
-      { "numero": "2", "carta": "Las arras", "nombres": "Claudia y Óscar Cruz" },
-      { "numero": "3", "carta": "Los anillos", "nombres": "Mariana y Luis Ortega" },
-      { "numero": "4", "carta": "El ramo", "nombres": "Fernanda Pérez" }
+      {
+        "numero": "1",
+        "carta": "El lazo",
+        "nombres": "Elena y Tomás Luna"
+      },
+      {
+        "numero": "2",
+        "carta": "Las arras",
+        "nombres": "Claudia y Óscar Cruz"
+      },
+      {
+        "numero": "3",
+        "carta": "Los anillos",
+        "nombres": "Mariana y Luis Ortega"
+      },
+      {
+        "numero": "4",
+        "carta": "El ramo",
+        "nombres": "Fernanda Pérez"
+      }
     ]
   },
   "cuentaRegresiva": {
@@ -85,12 +107,30 @@
   "programa": {
     "titulo": "El programa",
     "momentos": [
-      { "hora": "1:00", "momento": "Misa" },
-      { "hora": "3:00", "momento": "Llegada a la fiesta y aguas frescas" },
-      { "hora": "4:00", "momento": "Comida" },
-      { "hora": "6:00", "momento": "Vals y la víbora de la mar" },
-      { "hora": "7:00", "momento": "¡A bailar!" },
-      { "hora": "11:00", "momento": "Tornaboda con tamales" }
+      {
+        "hora": "1:00",
+        "momento": "Misa"
+      },
+      {
+        "hora": "3:00",
+        "momento": "Llegada a la fiesta y aguas frescas"
+      },
+      {
+        "hora": "4:00",
+        "momento": "Comida"
+      },
+      {
+        "hora": "6:00",
+        "momento": "Vals y la víbora de la mar"
+      },
+      {
+        "hora": "7:00",
+        "momento": "¡A bailar!"
+      },
+      {
+        "hora": "11:00",
+        "momento": "Tornaboda con tamales"
+      }
     ]
   },
   "vestimenta": {
@@ -108,12 +148,34 @@
   "galeria": {
     "titulo": "Nosotros",
     "fotos": [
-      { "foto": "./assets/img/foto1.webp", "alt": "Los novios en un pasillo de hacienda" },
-      { "foto": "./assets/img/foto2.webp", "alt": "Ramo de rosas sobre una blusa bordada" },
-      { "foto": "./assets/img/foto3.webp", "alt": "Los novios saliendo de la iglesia entre pétalos" },
-      { "foto": "./assets/img/foto4.webp", "alt": "Calle con papel picado y bugambilias" },
-      { "foto": "./assets/img/foto5.webp", "alt": "Ramo de flores rojas y naranjas" }
+      {
+        "foto": "./assets/img/foto1.webp",
+        "alt": "Los novios en un pasillo de hacienda"
+      },
+      {
+        "foto": "./assets/img/foto2.webp",
+        "alt": "Ramo de rosas sobre una blusa bordada"
+      },
+      {
+        "foto": "./assets/img/foto3.webp",
+        "alt": "Los novios saliendo de la iglesia entre pétalos"
+      },
+      {
+        "foto": "./assets/img/foto4.webp",
+        "alt": "Calle con papel picado y bugambilias"
+      },
+      {
+        "foto": "./assets/img/foto5.webp",
+        "alt": "Ramo de flores rojas y naranjas"
+      }
     ]
+  },
+  "instagram": {
+    "titulo": "¡La foto!",
+    "texto": "Comparte tus fotos de la fiesta con nuestro hashtag.",
+    "hashtag": "#XimeYRodrigo",
+    "link": "https://www.instagram.com/",
+    "boton": "Abrir Instagram"
   },
   "boletos": {
     "evento": "DEMO",
