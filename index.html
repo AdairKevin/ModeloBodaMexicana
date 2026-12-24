@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1f3c8c" />
+    <title>{{pagina.titulo}}</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbf7ee'/%3E%3Cpath d='M16 4l5 12-5 12-5-12z M4 16l12-5 12 5-12 5z' fill='%231f3c8c'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23f2b01e'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./assets/css/variables.css" />
+    <link rel="stylesheet" href="./assets/css/layout.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+    <link rel="stylesheet" href="./assets/css/pie-mirai.css" />
+  </head>
+
+  <body translate="no" class="cerrado">
+    <!-- Modelo Boda Mexicana · "Fiesta de pueblo": papel picado que se levanta, azulejo de talavera, bordado y lotería.
+         Los textos se editan en contenido.json -->
+    <template id="plantilla">
+      <svg class="sprite" aria-hidden="true">
+        <!-- Dibujos propios de Mirai -->
+        <symbol id="bandera" viewBox="0 0 100 120"><path fill-rule="evenodd" d="M0 0H100V112L95 120L90 112L85 120L80 112L75 120L70 112L65 120L60 112L55 120L50 112L45 120L40 112L35 120L30 112L25 120L20 112L15 120L10 112L5 120L0 112ZM10 8l3 3-3 3-3-3zM20 8l3 3-3 3-3-3zM30 8l3 3-3 3-3-3zM40 8l3 3-3 3-3-3zM50 8l3 3-3 3-3-3zM60 8l3 3-3 3-3-3zM70 8l3 3-3 3-3-3zM80 8l3 3-3 3-3-3zM90 8l3 3-3 3-3-3zM50 37l7 7-7 7-7-7zM64 51l7 7-7 7-7-7zM50 65l7 7-7 7-7-7zM36 51l7 7-7 7-7-7zM50 54l4 4-4 4-4-4zM20 24c4 4 4 8 0 12-4-4-4-8 0-12zM80 24c4 4 4 8 0 12-4-4-4-8 0-12zM20 84c4 4 4 8 0 12-4-4-4-8 0-12zM80 84c4 4 4 8 0 12-4-4-4-8 0-12zM12 100h6v4h-6zM31 100h6v4h-6zM50 100h6v4h-6zM69 100h6v4h-6zM88 100h6v4h-6z" /></symbol>
+        <symbol id="flor-talavera" viewBox="0 0 40 40"><g fill="var(--cobalto)"><path d="M20 2c5 6 5 12 0 16-5-4-5-10 0-16zM20 38c-5-6-5-12 0-16 5 4 5 10 0 16zM2 20c6-5 12-5 16 0-4 5-10 5-16 0zM38 20c-6 5-12 5-16 0 4-5 10-5 16 0z" /></g><circle cx="20" cy="20" r="4" fill="var(--amarillo)" /></symbol>
+        <!-- flor bordada: pétalos de puntada -->
+        <symbol id="bordado" viewBox="0 0 120 40"><g fill="none" stroke-width="3" stroke-linecap="round"><path d="M10 20h100" stroke="var(--verde)" stroke-dasharray="4 4" /><path d="M60 8c8 0 8 12 0 12s-8-12 0-12zM60 32c-8 0-8-12 0-12s8 12 0 12zM48 20c0-8 12-8 12 0s-12 8-12 0zM72 20c0 8-12 8-12 0s12-8 12 0z" stroke="var(--rosa)" /><path d="M28 14c6 2 6 10 0 12M92 14c-6 2-6 10 0 12" stroke="var(--naranja)" /></g><circle cx="60" cy="20" r="3.5" fill="var(--amarillo)" /></symbol>
+        <symbol id="ico-nota" viewBox="0 0 24 24"><path d="M9 18a3 3 0 1 1-2-2.8V5l12-2v11a3 3 0 1 1-2-2.8V6.3l-8 1.3z" /></symbol>
+      </svg>
+
+      <!-- 1. APERTURA: cortina de papel picado que se levanta -->
+      <div class="cortina" id="apertura">
+        <div class="cuerda c1" aria-hidden="true">
+          <svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg>
+        </div>
+        <div class="cuerda c2" aria-hidden="true">
+          <svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg>
+        </div>
+        <div class="cuerda c3" aria-hidden="true">
+          <svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg>
+        </div>
+        <button class="medallon" id="abrir" aria-label="{{apertura.botonAria}}">
+          <span class="medallon-nombres">{{portada.novia}}<i>&amp;</i>{{portada.novio}}</span>
+          <span class="medallon-instruccion">{{apertura.instruccion}}</span>
+        </button>
+      </div>
+
+      <main class="fiesta" id="invitationContent">
+        <!-- 2. PORTADA: arco con marco de talavera -->
+        <header class="portada">
+          <div class="tira-picada" aria-hidden="true">
+            <svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg><svg><use href="#bandera" /></svg>
+          </div>
+          <p class="portada-etiqueta">{{portada.etiqueta}}</p>
+          <div class="arco">
+            <img src="{{portada.foto}}" alt="{{portada.fotoAlt}}" width="900" height="1200" fetchpriority="high" />
+          </div>
+          <h1><span>{{portada.novia}}</span><em>y</em><span>{{portada.novio}}</span></h1>
+          <svg class="bordado" aria-hidden="true"><use href="#bordado" /></svg>
+          <p class="portada-fecha">{{portada.fecha}}</p>
+          <p class="portada-lugar">{{portada.lugar}}</p>
+        </header>
+
+        <!-- 3. MÚSICA: azulejo que gira -->
+        {{#musica}}
+        <section class="musica" id="seccionMusica">
+          <button class="azulejo-boton" id="playPauseBtn" aria-label="{{musica.botonAria}}" aria-pressed="false">
+            <svg class="azulejo-flor" aria-hidden="true"><use href="#flor-talavera" /></svg>
+            <svg class="icono-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+            <svg class="icono-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" /></svg>
+          </button>
+          <div>
+            <p class="mini">{{musica.etiqueta}}</p>
+            <p class="musica-cancion">{{musica.cancion}}</p>
+            <p class="musica-artista">{{musica.artista}}</p>
+            <div class="musica-progreso" aria-hidden="true"><span id="progressBar"></span></div>
+          </div>
+          <audio id="music" loop preload="none" src="{{musica.archivo}}"></audio>
+        </section>
+        {{/musica}}
+
+        <!-- 4. DEDICATORIA Y PADRES -->
+        {{#dedicatoria}}
+        <section class="seccion dedicatoria bloque">
+          <p>{{dedicatoria.texto}}</p>
+        </section>
+        {{/dedicatoria}}
+        {{#familia}}
+        <section class="seccion familia bloque">
+          <h2>{{familia.titulo}}</h2>
+          {{#familia.padres}}
+          <div class="padres"><p class="mini">{{titulo}}</p><p class="nombres">{{nombres}}</p></div>
+          {{/familia.padres}}
+        </section>
+        {{/familia}}
+
+        <!-- 5. PADRINOS como cartas de lotería -->
+        {{#padrinos}}
+        <section class="seccion bloque">
+          <h2>{{padrinos.titulo}}</h2>
+          <div class="loteria">
+            {{#padrinos.cartas}}
+            <article class="carta">
+              <span class="carta-numero">{{numero}}</span>
+              <svg class="carta-flor" aria-hidden="true"><use href="#flor-talavera" /></svg>
+              <p class="carta-nombres">{{nombres}}</p>
+              <p class="carta-titulo">{{carta}}</p>
+            </article>
+            {{/padrinos.cartas}}
+          </div>
+        </section>
+        {{/padrinos}}
+
+        <!-- 6. CUENTA REGRESIVA: cuatro azulejos -->
+        {{#cuentaRegresiva}}
+        <section class="seccion seccion-cobalto cuenta bloque">
+          <h2>{{cuentaRegresiva.titulo}}</h2>
+          <div class="azulejos">
+            <div><span class="time_number" id="dias">0</span><small>{{cuentaRegresiva.dias}}</small></div>
+            <div><span class="time_number" id="horas">0</span><small>{{cuentaRegresiva.horas}}</small></div>
+            <div><span class="time_number" id="minutos">0</span><small>{{cuentaRegresiva.minutos}}</small></div>
+            <div><span class="time_number" id="segundos">0</span><small>{{cuentaRegresiva.segundos}}</small></div>
+          </div>
+        </section>
+        {{/cuentaRegresiva}}
+
+        <!-- 7. CALENDARIO: el día lleva una flor de talavera -->
+        {{#calendario}}
+        <section class="seccion bloque">
+          <h2>{{calendario.titulo}}</h2>
+          <div class="calendario" id="calendario"></div>
+          <div class="botones">
+            <a class="boton" id="btnGoogleCal" href="#" target="_blank" rel="noopener">{{calendario.botonGoogle}}</a>
+            <button class="boton boton-claro" id="btnIcs" type="button">{{calendario.botonIcs}}</button>
+          </div>
+        </section>
+        {{/calendario}}
+
+        <!-- 8. UBICACIONES -->
+        {{#ubicaciones}}
+        <section class="seccion bloque">
+          <h2>{{ubicaciones.titulo}}</h2>
+          {{#ubicaciones.lugares}}
+          <article class="lugar">
+            <p class="lugar-titulo">{{titulo}}</p>
+            <p class="lugar-hora">{{hora}}</p>
+            <h3>{{lugar}}</h3>
+            <p>{{direccion}}</p>
+            <a class="boton" href="{{mapa}}" target="_blank" rel="noopener">{{boton}}</a>
+          </article>
+          {{/ubicaciones.lugares}}
+        </section>
+        {{/ubicaciones}}
+
+        <!-- 9. PROGRAMA: cada momento cuelga de una banderita -->
+        {{#programa}}
+        <section class="seccion bloque">
+          <h2>{{programa.titulo}}</h2>
+          <ol class="programa">
+            {{#programa.momentos}}
+            <li><svg class="mini-bandera" aria-hidden="true"><use href="#bandera" /></svg><span class="programa-hora">{{hora}}</span><span>{{momento}}</span></li>
+            {{/programa.momentos}}
+          </ol>
+        </section>
+        {{/programa}}
+
+        <!-- 10. VESTIMENTA Y REGALOS -->
+        {{#vestimenta}}
+        <section class="seccion bloque">
+          <h2>{{vestimenta.titulo}}</h2>
+          <p class="estilo">{{vestimenta.estilo}}</p>
+          <p>{{vestimenta.texto}}</p>
+          <svg class="bordado" aria-hidden="true"><use href="#bordado" /></svg>
+        </section>
+        {{/vestimenta}}
+        {{#regalos}}
+        <section class="seccion bloque">
+          <h2>{{regalos.titulo}}</h2>
+          <p>{{regalos.texto}}</p>
+          {{#regalos.codigo}}<p class="mini">{{regalos.codigo}}</p>{{/regalos.codigo}}
+          {{#regalos.link}}<a class="boton boton-claro" href="{{regalos.link}}" target="_blank" rel="noopener">{{regalos.boton}}</a>{{/regalos.link}}
+        </section>
+        {{/regalos}}
+
+        <!-- 11. GALERÍA enmarcada en azulejo -->
+        {{#galeria}}
+        <section class="seccion bloque">
+          <h2>{{galeria.titulo}}</h2>
+          <div class="galeria">
+            {{#galeria.fotos}}
+            <img src="{{foto}}" alt="{{alt}}" loading="lazy" />
+            {{/galeria.fotos}}
+          </div>
+        </section>
+        {{/galeria}}
+
+        <!-- PASE (boletos digitales): boleto de feria; solo aparece cuando el link trae ?id=CODIGO -->
+        {{#boletos}}
+        <div class="pase" data-boleto="{{boletos.evento}}" hidden>
+          <p class="mini">{{boletos.titulo}}</p>
+          <p class="pase-reservado">{{boletos.reservado}}</p>
+          <p class="pase-nombre" data-boleto-nombre></p>
+          <p class="pase-lugares" data-boleto-lugares></p>
+        </div>
+        {{/boletos}}
+
+        <!-- 12. CONFIRMACIÓN por WhatsApp -->
+        {{#confirmacion}}
+        <section class="seccion confirmar bloque" data-confirma-whatsapp>
+          <h2>{{confirmacion.titulo}}</h2>
+          <p>{{confirmacion.texto}}</p>
+          <form class="rsvp-form">
+            <label>{{confirmacion.campoNombre}}<input name="nombre" type="text" autocomplete="name" required /></label>
+            <label>{{confirmacion.campoAsistentes}}<input name="personas" type="number" min="1" value="1" inputmode="numeric" required /></label>
+            <label>{{confirmacion.campoMensaje}}<textarea name="mensaje" rows="2"></textarea></label>
+            <button type="submit" class="boton boton-rosa">{{confirmacion.boton}}</button>
+          </form>
+        </section>
+        {{/confirmacion}}
+
+        <!-- Pie de Mirai: igual en todos los modelos, no se quita -->
+        {{#footer}}
+        <footer class="pie-mirai">
+          <svg class="pie-logo" viewBox="50 0 166 180" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M 62.68,106 c -1.24,-5.17 6.22,-42.65 14.58,-36.64 c 2.72,2.72 16.16,8.98 13.97,13.57 c -8.82,16.32 -8.01,35.44 2.62,50.72 c 1.11,2.06 7.01,7.63 6.76,9.66 c -3.05,5.15 -7.54,10.67 -11.53,15.17 c -1.25,0.46 -2.36,0.18 -3.31,-0.84 c -14.8,-12.99 -23.01,-32.01 -23.09,-51.64 Z M 168.07,142.99 c 0.22,-0.62 0.5,-1.2 0.86,-1.76 c 15.33,-16.17 19.27,-38.33 8.52,-58.23 c -0.24,-0.8 -0.33,-1.61 -0.25,-2.44 c 1.55,-3.02 11.67,-9.46 14.94,-11.67 c 2.06,-0.78 3.59,-0.17 4.6,1.83 c 15.96,28.01 11,63.84 -12.5,86 c -1,0.98 -2.17,1.56 -3.52,1.75 c -2.92,-1.62 -11.31,-12.47 -12.65,-15.48 Z M 94.08,163 c 0.43,-1.03 0.99,-1.98 1.67,-2.85 c 2.49,-2.27 8.31,-12.88 11.57,-12.65 c 14.79,6.3 27.66,9.44 43.68,3.98 c 3.02,-0.5 9.89,-5.65 12.53,-3.43 c 3.34,3.94 6.55,7.98 9.65,12.12 c 1.27,1.75 2.17,3.09 0.33,4.88 c -8.95,7.32 -27.46,12.29 -39.03,11.7 c -9.93,0.9 -35.18,-5.02 -40.4,-13.75 Z" /><path fill="#a5cd39" fill-rule="evenodd" d="M 96.96,62 c 1.08,-45.55 69.3,-49.34 74.6,-2.38 c 1.78,22.01 -19.68,32.99 -29.75,49.71 c -2.48,3.8 -4.95,7.57 -7.44,11.31 c -0.42,-0.02 -0.75,-0.19 -1,-0.53 c -7.88,-13.42 -17.26,-24.72 -28.05,-35.86 c -5.47,-6.42 -8.25,-13.83 -8.36,-22.25 Z" /></svg>
+          <p>{{footer.texto}} {{footer.marca}}</p>
+          <p class="pie-frase">{{footer.frase}}</p>
+          <a class="pie-whatsapp" href="{{footer.whatsapp}}" target="_blank" rel="noopener">{{footer.whatsappTexto}}</a>
+          <nav aria-label="Redes de Mirai">
+            <a href="{{footer.instagram}}" target="_blank" rel="noopener">Instagram</a>
+            <a href="{{footer.facebook}}" target="_blank" rel="noopener">Facebook</a>
+            <a href="{{footer.tiktok}}" target="_blank" rel="noopener">TikTok</a>
+          </nav>
+          <small>{{footer.anio}}</small>
+        </footer>
+        {{/footer}}
+      </main>
+
+      {{#musica}}<button class="musica-flotante" id="musicFloat" aria-label="{{musica.botonFlotanteAria}}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-nota" /></svg></button>{{/musica}}
+
+      <script src="./assets/js/main.js"></script>
+      {{#boletos}}<script src="./assets/js/boletos.js"></script>{{/boletos}}
+    </template>
+
+    <script src="./assets/js/motor.js"></script>
+  </body>
+</html>

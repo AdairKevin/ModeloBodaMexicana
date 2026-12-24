@@ -1,0 +1,12 @@
+/* Tablets y escritorio: la invitación queda centrada sobre azulejo */
+@media (min-width: 768px) {
+  body {
+    background: var(--talavera) 0 0 / 90px 90px;
+  }
+  .fiesta {
+    max-width: 460px;
+    margin: 0 auto;
+    background: var(--blanco);
+    box-shadow: 0 0 0 10px var(--blanco), 0 0 0 13px var(--cobalto), 0 30px 80px rgba(22, 41, 106, 0.4);
+  }
+}

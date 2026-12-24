@@ -1,0 +1,149 @@
+{
+  "_instrucciones": "Aquí se cambian TODOS los textos, fotos, links y datos de la invitación. Para ocultar una sección pon su clave en false (ejemplo: \"musica\": false). Los textos aceptan <br> para saltos de línea. La fecha de evento.inicio la usan la cuenta regresiva y el calendario. Cada padrino tiene su carta de lotería con número y nombre de la carta. El pase solo aparece si el link trae ?id=CODIGO.",
+  "pagina": {
+    "titulo": "Ximena & Rodrigo · ¡Nos casamos!"
+  },
+  "evento": {
+    "inicio": "2027-11-06T13:00",
+    "duracionHoras": 10,
+    "tituloCalendario": "Boda de Ximena y Rodrigo",
+    "lugarCalendario": "Ex Convento de Santa Rosa, Puebla"
+  },
+  "apertura": {
+    "instruccion": "Toca para que empiece la fiesta",
+    "botonAria": "Levantar el papel picado y abrir la invitación"
+  },
+  "portada": {
+    "etiqueta": "¡Que vivan los novios!",
+    "novia": "Ximena",
+    "novio": "Rodrigo",
+    "foto": "./assets/img/portada.webp",
+    "fotoAlt": "Los novios abrazados bajo los arcos del convento",
+    "fecha": "6 de noviembre de 2027",
+    "lugar": "Puebla, México"
+  },
+  "musica": {
+    "etiqueta": "Para que suene la fiesta",
+    "archivo": "./assets/music/cancion.mp3",
+    "cancion": "Son de los novios",
+    "artista": "Composición original de Mirai",
+    "botonAria": "Reproducir o pausar la canción",
+    "botonFlotanteAria": "Pausar o reproducir la música"
+  },
+  "dedicatoria": {
+    "texto": "Con el corazón bordado de alegría, y la bendición de Dios y de nuestros padres, queremos que estés con nosotros el día que unimos nuestras vidas."
+  },
+  "familia": {
+    "titulo": "Nuestros padres",
+    "padres": [
+      { "titulo": "De la novia", "nombres": "Rosa María Pérez y Jorge Luna" },
+      { "titulo": "Del novio", "nombres": "Guadalupe Cruz y Manuel Ortega" }
+    ]
+  },
+  "padrinos": {
+    "titulo": "La lotería de los padrinos",
+    "cartas": [
+      { "numero": "1", "carta": "El lazo", "nombres": "Elena y Tomás Luna" },
+      { "numero": "2", "carta": "Las arras", "nombres": "Claudia y Óscar Cruz" },
+      { "numero": "3", "carta": "Los anillos", "nombres": "Mariana y Luis Ortega" },
+      { "numero": "4", "carta": "El ramo", "nombres": "Fernanda Pérez" }
+    ]
+  },
+  "cuentaRegresiva": {
+    "titulo": "Ya nomás faltan",
+    "dias": "días",
+    "horas": "horas",
+    "minutos": "minutos",
+    "segundos": "segundos"
+  },
+  "calendario": {
+    "titulo": "Aparta la fecha",
+    "botonGoogle": "Google Calendar",
+    "botonIcs": "Apple / Outlook"
+  },
+  "ubicaciones": {
+    "titulo": "Dónde nos vemos",
+    "lugares": [
+      {
+        "titulo": "Misa",
+        "hora": "1:00 p. m.",
+        "lugar": "Templo de Santo Domingo",
+        "direccion": "5 de Mayo s/n, Centro, Puebla, Pue.",
+        "mapa": "https://maps.google.com/?q=Puebla",
+        "boton": "Cómo llegar"
+      },
+      {
+        "titulo": "Fiesta",
+        "hora": "3:00 p. m.",
+        "lugar": "Ex Convento de Santa Rosa",
+        "direccion": "Calle 3 Norte 1203, Centro, Puebla, Pue.",
+        "mapa": "https://maps.google.com/?q=Puebla",
+        "boton": "Cómo llegar"
+      }
+    ]
+  },
+  "programa": {
+    "titulo": "El programa",
+    "momentos": [
+      { "hora": "1:00", "momento": "Misa" },
+      { "hora": "3:00", "momento": "Llegada a la fiesta y aguas frescas" },
+      { "hora": "4:00", "momento": "Comida" },
+      { "hora": "6:00", "momento": "Vals y la víbora de la mar" },
+      { "hora": "7:00", "momento": "¡A bailar!" },
+      { "hora": "11:00", "momento": "Tornaboda con tamales" }
+    ]
+  },
+  "vestimenta": {
+    "titulo": "¿Qué me pongo?",
+    "estilo": "Formal con toque mexicano",
+    "texto": "Bordados, rebozos, guayaberas y colores alegres son bienvenidos. Evita el blanco."
+  },
+  "regalos": {
+    "titulo": "Regalos",
+    "texto": "Tu presencia es nuestro mejor regalo. Si quieres apoyarnos, tendremos lluvia de sobres.",
+    "codigo": "",
+    "link": "",
+    "boton": ""
+  },
+  "galeria": {
+    "titulo": "Nosotros",
+    "fotos": [
+      { "foto": "./assets/img/foto1.webp", "alt": "Los novios en un pasillo de hacienda" },
+      { "foto": "./assets/img/foto2.webp", "alt": "Ramo de rosas sobre una blusa bordada" },
+      { "foto": "./assets/img/foto3.webp", "alt": "Los novios saliendo de la iglesia entre pétalos" },
+      { "foto": "./assets/img/foto4.webp", "alt": "Calle con papel picado y bugambilias" },
+      { "foto": "./assets/img/foto5.webp", "alt": "Ramo de flores rojas y naranjas" }
+    ]
+  },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Tu boleto para la fiesta",
+    "reservado": "Con mucho cariño para"
+  },
+  "confirmacion": {
+    "titulo": "¿Contamos contigo?",
+    "texto": "Por favor confírmanos antes del 6 de octubre.",
+    "whatsapp": "525500000000",
+    "campoNombre": "Nombre completo",
+    "campoAsistentes": "Número de asistentes",
+    "campoMensaje": "Un mensaje para los novios (opcional)",
+    "boton": "Confirmar por WhatsApp",
+    "mensajeWhatsapp": {
+      "saludo": "¡Hola! Confirmo mi asistencia a la boda de Ximena y Rodrigo.",
+      "nombre": "Nombre",
+      "asistentes": "Asistentes",
+      "mensaje": "Mensaje"
+    }
+  },
+  "footer": {
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20Boda%20Mexicana%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
+  }
+}

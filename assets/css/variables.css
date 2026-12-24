@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Yeseva+One&family=Work+Sans:wght@400;500;700&display=swap");
+/* "Fiesta de pueblo": cobalto de talavera, rosa mexicano, cempasúchil y verde. Edita aquí colores y tipografías */
+:root {
+  --cobalto: #1f3c8c;
+  --cobalto-2: #16296a;
+  --blanco: #fbf7ee;
+  --rosa: #e0157a;
+  --amarillo: #f2b01e;
+  --naranja: #ee6a1f;
+  --verde: #23885a;
+  --morado: #7b3fa0;
+  --tinta: #1d1b2e;
+  --font-titulo: "Yeseva One", "Georgia", serif;
+  --font-texto: "Work Sans", system-ui, sans-serif;
+  --ease-salida: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-movimiento: cubic-bezier(0.77, 0, 0.175, 1);
+  /* azulejo de talavera (dibujo propio) */
+  --talavera: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%23fbf7ee'/%3E%3Cg fill='%231f3c8c'%3E%3Cpath d='M30 10c5 6 5 12 0 16-5-4-5-10 0-16zM30 50c-5-6-5-12 0-16 5 4 5 10 0 16zM10 30c6-5 12-5 16 0-4 5-10 5-16 0zM50 30c-6 5-12 5-16 0 4-5 10-5 16 0z'/%3E%3Cpath d='M0 0h12a12 12 0 0 1-12 12zM60 0v12A12 12 0 0 1 48 0zM0 60V48a12 12 0 0 1 12 12zM60 60H48a12 12 0 0 1 12-12z'/%3E%3C/g%3E%3Ccircle cx='30' cy='30' r='4' fill='%23f2b01e'/%3E%3Cg fill='%23f2b01e'%3E%3Ccircle cx='4' cy='4' r='2'/%3E%3Ccircle cx='56' cy='4' r='2'/%3E%3Ccircle cx='4' cy='56' r='2'/%3E%3Ccircle cx='56' cy='56' r='2'/%3E%3C/g%3E%3C/svg%3E");
+}
