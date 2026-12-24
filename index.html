@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./assets/css/layout.css" />
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/responsive.css" />
+    <link rel="stylesheet" href="./assets/css/tematica.css" />
     <link rel="stylesheet" href="./assets/css/pie-mirai.css" />
   </head>
 
@@ -180,6 +181,27 @@
         </section>
         {{/regalos}}
 
+        <!-- LA PIÑATA: exclusiva de este modelo. Al tercer golpe se rompe -->
+        {{#pinata}}
+        <section class="seccion t-pinata bloque">
+          <h2>{{pinata.titulo}}</h2>
+          <p>{{pinata.texto}}</p>
+          <button class="t-tocar" id="tPinata" type="button" aria-label="{{pinata.boton}}" data-paso="0">
+            <span class="t-confeti" aria-hidden="true"><i style="--a: 0deg; --k: 0"></i><i style="--a: 20deg; --k: 1"></i><i style="--a: 40deg; --k: 2"></i><i style="--a: 60deg; --k: 3"></i><i style="--a: 80deg; --k: 0"></i><i style="--a: 100deg; --k: 1"></i><i style="--a: 120deg; --k: 2"></i><i style="--a: 140deg; --k: 3"></i><i style="--a: 160deg; --k: 0"></i><i style="--a: 180deg; --k: 1"></i><i style="--a: 200deg; --k: 2"></i><i style="--a: 220deg; --k: 3"></i><i style="--a: 240deg; --k: 0"></i><i style="--a: 260deg; --k: 1"></i><i style="--a: 280deg; --k: 2"></i><i style="--a: 300deg; --k: 3"></i><i style="--a: 320deg; --k: 0"></i><i style="--a: 340deg; --k: 1"></i></span>
+            <svg viewBox="0 0 240 260" aria-hidden="true">
+              <path d="M120 0v70" stroke="#1d1b2e" stroke-width="3" />
+              <g stroke="#fbf7ee" stroke-width="3" stroke-linejoin="round">
+                <path d="M100 96L120 34l20 62z" fill="#f2b01e" /><path d="M158 100l62-22-38 54z" fill="#23885a" /><path d="M182 158l46 48-64-14z" fill="#ee6a1f" />
+                <path d="M100 206l20 50 20-50z" fill="#7b3fa0" /><path d="M58 158l-46 48 64-14z" fill="#1f3c8c" /><path d="M82 100L20 78l38 54z" fill="#ee6a1f" />
+                <circle cx="120" cy="148" r="64" fill="#e0157a" />
+              </g>
+              <g fill="none" stroke="#fbf7ee" stroke-width="5" stroke-dasharray="7 6"><circle cx="120" cy="148" r="50" /><circle cx="120" cy="148" r="33" stroke="#f2b01e" /><circle cx="120" cy="148" r="15" /></g>
+            </svg>
+          </button>
+          <p class="t-voz" id="tDale" aria-live="polite">{{pinata.boton}}</p>
+        </section>
+        {{/pinata}}
+
         <!-- 11. GALERÍA enmarcada en azulejo -->
         {{#galeria}}
         <section class="seccion bloque">
@@ -191,6 +213,17 @@
           </div>
         </section>
         {{/galeria}}
+
+        <!-- AGUAS FRESCAS: exclusiva de este modelo. Los vitroleros se llenan al verlos -->
+        {{#aguas}}
+        <section class="seccion t-aguas bloque">
+          <h2>{{aguas.titulo}}</h2>
+          <p>{{aguas.texto}}</p>
+          <ul class="t-lista t-vitroleros t-dibujo">
+            {{#aguas.sabores}}<li style="--c: {{color}}"><span class="t-vitrolero" aria-hidden="true"><i></i></span><b>{{nombre}}</b></li>{{/aguas.sabores}}
+          </ul>
+        </section>
+        {{/aguas}}
 
         <!-- INSTAGRAM: el hashtag de la fiesta -->
         {{#instagram}}
@@ -246,6 +279,7 @@
       {{#musica}}<button class="musica-flotante" id="musicFloat" aria-label="{{musica.botonFlotanteAria}}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-nota" /></svg></button>{{/musica}}
 
       <script src="./assets/js/main.js"></script>
+      <script src="./assets/js/tematica.js"></script>
       {{#boletos}}<script src="./assets/js/boletos.js"></script>{{/boletos}}
     </template>
 

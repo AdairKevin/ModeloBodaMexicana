@@ -145,6 +145,34 @@
     "link": "",
     "boton": ""
   },
+  "pinata": {
+    "titulo": "¡Dale, dale, dale!",
+    "texto": "No pierdas el tino: adentro hay algo para ti.",
+    "boton": "Toca la piñata",
+    "golpes": [
+      "¡Dale! Ya se movió.",
+      "¡Otra vez! Ya mero cae.",
+      "¡Se rompió! Vale por un baile con los novios."
+    ]
+  },
+  "aguas": {
+    "titulo": "Las aguas frescas",
+    "texto": "Al llegar te esperan bien frías. Ve escogiendo.",
+    "sabores": [
+      {
+        "nombre": "Jamaica",
+        "color": "#a3123f"
+      },
+      {
+        "nombre": "Horchata",
+        "color": "#eaddc2"
+      },
+      {
+        "nombre": "Tamarindo",
+        "color": "#a5662b"
+      }
+    ]
+  },
   "galeria": {
     "titulo": "Nosotros",
     "fotos": [
